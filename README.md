@@ -12,6 +12,7 @@ Built by **Team Cyberia** for **Challenge 3: The Data Gap for Local Entrepreneur
 ---
 
 ## Key Features
+
 ### Home
 * Personalized dashboard
 * Sales tracker with revenue, cost & profit charts
@@ -40,9 +41,9 @@ Built by **Team Cyberia** for **Challenge 3: The Data Gap for Local Entrepreneur
 * AI-generated market insights
 
 ### Nabras AI
-* **Supplier Finder** – Finds real suppliers with delivery estimates
-* **Business Health** – 12-question AI assessment with recommendations and opportunity analysis
-* **Business Advisor** – Recommends relevant UAE funding and government support programs
+* **Supplier Finder** – Finds real suppliers with delivery estimates and rankings, guided by an AI chatbot that helps you describe what you need and walks you through your options step by step
+* **Business Health** – 12-question AI assessment with recommendations and opportunity analysis, supported by an AI chatbot that guides you through each question and explains your results with personalised recommendations
+* **Business Advisor** – Recommends relevant UAE funding and government support programs with an AI chatbot that helps identify which programs suit your situation and advises on who to contact next
 
 ### Community
 * Post business needs and offers
@@ -144,9 +145,9 @@ npm run build
 
 All agents use **Claude Sonnet 4.6** and return structured JSON.
 
-* **Supplier Finder** – Finds suppliers with delivery estimates and rankings.
-* **Business Health** – Scores six business dimensions and provides personalized recommendations.
-* **Business Advisor** – Suggests official UAE funding and support programs with verifiable links.
+* **Supplier Finder** – Finds suppliers with delivery estimates and rankings, with a conversational AI chatbot to help you refine your search and compare options.
+* **Business Health** – Scores six business dimensions and provides personalised recommendations, delivered through an AI chatbot that guides you through the assessment and explains each insight.
+* **Business Advisor** – Suggests official UAE funding and support programs with verifiable links, supported by an AI chatbot that helps you understand which programs apply to your situation and who to speak to next.
 * **Market Analyst** – Generates AI summaries for Market Pulse.
 
 ---
